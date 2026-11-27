@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Anonymous shoppers stay on legacy",
+    "flag": "checkout_v2",
+    "enabled": false,
+    "value": "legacy"
+  },
+  {
+    "name": "Beta shoppers see express",
+    "flag": "checkout_v2",
+    "identity": "demo-beta",
+    "traits": {
+      "checkout_beta": "yes"
+    },
+    "enabled": true,
+    "value": "express"
+  },
+  {
+    "name": "Other shoppers stay on legacy",
+    "flag": "checkout_v2",
+    "identity": "demo-standard",
+    "traits": {
+      "checkout_beta": "no"
+    },
+    "enabled": false,
+    "value": "legacy"
+  }
+]

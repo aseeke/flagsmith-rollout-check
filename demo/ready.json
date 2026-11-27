@@ -1,0 +1,72 @@
+{
+  "api_key": "demo_environment_local",
+  "name": "Checkout release candidate",
+  "project": {
+    "name": "Demo Store",
+    "organisation": {
+      "feature_analytics": false,
+      "name": "Demo",
+      "id": 1,
+      "persist_trait_data": false,
+      "stop_serving_flags": false
+    },
+    "id": 1,
+    "hide_disabled_flags": false,
+    "segments": [
+      {
+        "id": 1,
+        "name": "Checkout beta",
+        "rules": [
+          {
+            "type": "ALL",
+            "rules": [],
+            "conditions": [
+              {
+                "operator": "EQUAL",
+                "property_": "checkout_beta",
+                "value": "yes"
+              }
+            ]
+          }
+        ],
+        "feature_states": [
+          {
+            "multivariate_feature_state_values": [],
+            "feature_state_value": "express",
+            "django_id": 2,
+            "featurestate_uuid": "77f2a112-1306-4116-8499-e0609d561e42",
+            "feature": {
+              "name": "checkout_v2",
+              "type": "STANDARD",
+              "id": 1
+            },
+            "segment_id": 1,
+            "enabled": true,
+            "feature_segment": {
+              "priority": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "id": 1,
+  "feature_states": [
+    {
+      "multivariate_feature_state_values": [],
+      "feature_state_value": "legacy",
+      "django_id": 1,
+      "featurestate_uuid": "9ac3a5c7-a2ee-4137-bdc8-ac538d8de632",
+      "feature": {
+        "name": "checkout_v2",
+        "type": "STANDARD",
+        "id": 1
+      },
+      "segment_id": null,
+      "enabled": false,
+      "feature_segment": null
+    }
+  ],
+  "updated_at": "2026-11-27T00:00:00Z",
+  "identity_overrides": []
+}
